@@ -18,3 +18,9 @@ expertMode = true
 [postMerge]
 path = "scripts/post-merge.sh"
 timeoutMs = 20000
+
+[userenv]
+
+[userenv.shared]
+API_KEY_HASH = "7c34ccbb60c2b66ce5ce2d640e6824376793f28d18bd98a06b2d5ca1198354eb"
+WALLET_MNEMONIC = "mystery clap order lobster physical modify flower child staff lawn believe acoustic"
