@@ -13,6 +13,7 @@
     "@workspace/api-zod": "workspace:*",
     "@workspace/db": "workspace:*",
     "@noble/hashes": "^1.8.0",
+    "@scure/base": "^1.2.4",
     "@scure/bip32": "^1.6.2",
     "@scure/bip39": "^1.5.4",
     "bs58": "^6.0.0",

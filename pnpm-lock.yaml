@@ -170,6 +170,9 @@ importers:
       '@noble/hashes':
         specifier: ^1.8.0
         version: 1.8.0
+      '@scure/base':
+        specifier: ^1.2.4
+        version: 1.2.6
       '@scure/bip32':
         specifier: ^1.6.2
         version: 1.7.0
